@@ -95,7 +95,7 @@ export default function Site() {
       [],
       $<HTMLElement>("#mjHint"),
       { motion: () => !reduce, dark: () => false, onMotion: () => {}, onTheme: () => {} },
-      { target: paint, foam: 0.0015, stir: -6, radius: 4, decay: 1, flow: 0.6, push: 1.2, sim: 0.5, touch: true, foamColor: "#f2f3f5" },
+      { target: paint, foam: 0.002, stir: -10, radius: 5, decay: 1, flow: 0.6, push: 1.2, sim: 0.5, touch: true, foamColor: "#f2f3f5" },
     );
     if (ink) {
       $("#top").classList.add("gl");
@@ -192,26 +192,6 @@ export default function Site() {
 
   return (
     <div className="mj" ref={root}>
-      <header className="head">
-        <a className="brand" href="#top" aria-label="Majestic Car Wash, top">
-          <span className="script">Majestic</span>
-          <span className="sub">Hand Car Wash · Beverly Grove</span>
-        </a>
-        <nav className="head-nav" aria-label="Main">
-          {NAV.map((n) => (
-            <a key={n.href} href={n.href}>
-              <Roll text={n.label} />
-            </a>
-          ))}
-        </nav>
-        <Pill href={TEL} solid>
-          Call {PHONE}
-        </Pill>
-        <button type="button" className="burger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}>
-          <i />
-          <i />
-        </button>
-      </header>
 
       <div className={"dock" + (menu ? " hide" : "")}>
         <nav className="dock-links" aria-label="Sections">
@@ -262,6 +242,26 @@ export default function Site() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img id="mjPaint" className="hero-paint" src="/premium/paint.jpg" alt="" crossOrigin="anonymous" />
           <canvas id="mjFoam" aria-hidden="true" />
+          <header className="head">
+            <a className="brand" href="#top" aria-label="Majestic Car Wash, top">
+              <span className="script">Majestic</span>
+              <span className="sub">Hand Car Wash · Beverly Grove</span>
+            </a>
+            <nav className="head-nav" aria-label="Main">
+              {NAV.map((n) => (
+                <a key={n.href} href={n.href}>
+                  <Roll text={n.label} />
+                </a>
+              ))}
+            </nav>
+            <Pill href={TEL} solid>
+              Call {PHONE}
+            </Pill>
+            <button type="button" className="burger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}>
+              <i />
+              <i />
+            </button>
+          </header>
           <div className="hero-over">
             <p className="hero-kicker">
               <span className="dot" aria-hidden="true" /> {status}

@@ -82,7 +82,7 @@ void main(){
   if (uFill > 0.0) {
     // foam creeps back from its edges, a little everywhere
     float n = noise(uv * 3.0 + uTime * 0.05);
-    ink = mix(ink, 0.95 + 0.25 * n, uFill * (0.15 + 6.0 * blur));
+    ink = mix(ink, 0.95 + 0.25 * n, uFill * (0.2 + 1.5 * blur));
   }
   if (uPull > 0.0) {
     // portrait: a soft uneven pool floods in, fastest next to ink that is already there
