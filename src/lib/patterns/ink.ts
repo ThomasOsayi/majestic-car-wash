@@ -138,7 +138,7 @@ void main(){
     col += edge * 0.18 * (1.0 - cover) - edge * 0.08 * cover;
     vec3 n = normalize(vec3(-gx * 3.0, -gy * 3.0, 0.4));
     float wet = smoothstep(0.02, 0.3, d) * (1.0 - cover);
-    float g = glit(uv, floor(uTime * 1.4) * 3.1, (1.0 - cover) * 0.05 + wet * 0.5, n);
+    float g = glit(uv, floor(uTime * 1.4) * 3.1, (1.0 - cover) * 0.015 + wet * 0.18, n);
     col += vec3(1.0, 0.98, 0.95) * g * 0.5;
     gl_FragColor = vec4(col, 1.0);
     return;

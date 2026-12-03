@@ -1,5 +1,5 @@
 Photos from Unsplash (Unsplash License), used in the /premium redesign:
-- paint.jpg: photo-1768146831857-f33be17a9e62
+- paint.jpg: photo-1788273307205-94c8f5249a7c
 - step-presoak.jpg: photo-1608506375591-b90e1f955e4b
 - step-handwash.jpg: photo-1694678505383-676d78ea3b96
 - step-rinse.jpg: photo-1520340356584-f9917d1eea6f
